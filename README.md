@@ -1,21 +1,21 @@
 <div align="center">
 
-# UltraStack — Zero-Trust Browser Utilities & Developer Reference Suite
+# ⚡ UltraStack — Zero-Trust Browser Utilities, Developer APIs & AI Datasets
 
-**100% client-side WebAssembly tools for web font optimization, bank/broker PDF-to-Excel conversion, e-commerce shipping label cropping, and technical developer documentation.**
+**100% client-side WebAssembly tools for web font optimization, bank/broker PDF-to-Excel conversion, e-commerce shipping label cropping, developer APIs, and synthetic AI datasets.**
 
 [![Central Hub](https://img.shields.io/badge/Hub-apps.ultrastack.org-4F46E5?style=flat-square)](https://apps.ultrastack.org)
-[![Execution](https://img.shields.io/badge/Execution-100%25_Local_WASM-059669?style=flat-square)](#privacy--zero-trust-architecture)
-[![Server Uploads](https://img.shields.io/badge/Server_Uploads-Zero_Files_Uploaded-059669?style=flat-square)](#privacy--zero-trust-architecture)
-[![Hosted On](https://img.shields.io/badge/Hosted_On-Cloudflare_Pages-F38020?style=flat-square)](https://apps.ultrastack.org)
+[![Processing](https://img.shields.io/badge/Execution-100%25_Local_WASM-059669?style=flat-square)](#privacy--zero-trust-architecture)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-ayushjoshi2012-FFD21E?style=flat-square)](https://huggingface.co/ayushjoshi2012)
+[![RapidAPI](https://img.shields.io/badge/RapidAPI-UltraStack_APIs-0055DA?style=flat-square)](https://rapidapi.com/team/ultrastack-ultrastack-default)
 
-[Explore All Tools](https://apps.ultrastack.org) • [WOFF2 Font Subsetter](https://fontsubset.ultrastack.org) • [Statement2XLSX](https://statement2xlsx.ultrastack.org) • [LabelCrop](https://labelcrop.ultrastack.org) • [Developer Guides](#developer-knowledge--reference-hubs)
+[Explore All Tools](https://apps.ultrastack.org) • [WOFF2 Font Subsetter](https://fontsubset.ultrastack.org) • [Statement2XLSX](https://statement2xlsx.ultrastack.org) • [LabelCrop](https://labelcrop.ultrastack.org) • [Hugging Face Datasets](https://huggingface.co/ayushjoshi2012) • [RapidAPI Hub](https://rapidapi.com/team/ultrastack-ultrastack-default)
 
 </div>
 
 ---
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [Overview](#overview)
 - [Core Browser Utilities](#core-browser-utilities)
@@ -23,26 +23,27 @@
   - [2. Bank & Broker Statement PDF to Excel](#2-bank--broker-statement-pdf-to-excel)
   - [3. E-Commerce Thermal Shipping Label Cropper](#3-e-commerce-thermal-shipping-label-cropper)
   - [4. UltraStack Desktop Suite](#4-ultrastack-desktop-suite)
+- [Synthetic AI Datasets & Developer APIs](#synthetic-ai-datasets--developer-apis)
 - [Developer Knowledge & Reference Hubs](#developer-knowledge--reference-hubs)
 - [Privacy & Zero-Trust Architecture](#privacy--zero-trust-architecture)
-- [Repository Index of Direct Workflows](#repository-index-of-direct-workflows)
+- [Complete Ecosystem Index](#complete-ecosystem-index)
 
 ---
 
-## Overview
+## 🧭 Overview
 
-**UltraStack** ([apps.ultrastack.org](https://apps.ultrastack.org)) is an ecosystem of single-purpose web utilities and engineering reference portals built for developers, chartered accountants, and e-commerce operators. Unlike cloud converters that require uploading sensitive financial PDFs, proprietary font binaries, or customer shipping labels to remote servers, every UltraStack utility executes deterministically inside your local browser memory.
+**UltraStack** ([apps.ultrastack.org](https://apps.ultrastack.org)) is an ecosystem of privacy-first browser utilities, developer microservices, synthetic code-remediation datasets, and engineering reference portals. Every browser utility executes deterministically in local memory via WebAssembly—zero server uploads and zero file retention.
 
 ---
 
-## Core Browser Utilities
+## 🛠️ Core Browser Utilities
 
 | Application | Primary Use Case | Engine & Execution | Direct Launch |
 | :--- | :--- | :--- | :--- |
-| **UltraStack Apps Hub** | Unified launcher for web utilities & native desktop tools | Static Edge Directory | [apps.ultrastack.org](https://apps.ultrastack.org) |
-| **WOFF2 Font Subsetter** | Subset `.ttf`, `.otf`, `.woff2` & variable fonts, split CSS `unicode-range`, calculate CLS `size-adjust` | HarfBuzz WASM + Web Worker | [fontsubset.ultrastack.org](https://fontsubset.ultrastack.org) |
-| **Statement2XLSX** | Parse multi-page & password-protected Indian bank/broker PDF statements into `.xlsx` | Client-Side PDF.js + SheetJS | [statement2xlsx.ultrastack.org](https://statement2xlsx.ultrastack.org) |
-| **LabelCrop** | Auto-detect and crop multi-page marketplace shipping PDFs into 4x6 thermal labels | Client-Side PDF Vector Cropper | [labelcrop.ultrastack.org](https://labelcrop.ultrastack.org) |
+| 🚀 **UltraStack Apps Hub** | Unified launcher for web utilities & native desktop tools | Static Edge Directory | [apps.ultrastack.org](https://apps.ultrastack.org) |
+| 🔤 **WOFF2 Font Subsetter** | Subset `.ttf`, `.otf`, `.woff2` & variable fonts, split CSS `unicode-range`, calculate CLS `size-adjust` | HarfBuzz WASM + Web Worker | [fontsubset.ultrastack.org](https://fontsubset.ultrastack.org) |
+| 📊 **Statement2XLSX** | Parse multi-page & password-protected Indian bank/broker PDF statements into `.xlsx` | Client-Side PDF.js + SheetJS | [statement2xlsx.ultrastack.org](https://statement2xlsx.ultrastack.org) |
+| 📦 **LabelCrop** | Auto-detect and crop multi-page marketplace shipping PDFs into 4x6 thermal labels | Client-Side PDF Vector Cropper | [labelcrop.ultrastack.org](https://labelcrop.ultrastack.org) |
 
 ---
 
@@ -118,17 +119,26 @@ Built for Indian e-commerce sellers dispatching daily orders across marketplaces
 
 ---
 
-## Developer Knowledge & Reference Hubs
+## 🤖 Synthetic AI Datasets & Developer APIs
 
-| Reference Hub | Focus Area | Live Portal |
+| Platform | Catalog Focus | Direct Profile |
 | :--- | :--- | :--- |
-| **StackCompare** | Side-by-side technical comparisons of frameworks, databases, ORMs, and cloud runtimes | [stackcompare.ultrastack.org](https://stackcompare.ultrastack.org) |
-| **Deployment Fixes** | Root-cause diagnostics and verified fixes for production build, Docker, and edge deployment errors | [deployment-fixes.ultrastack.org](https://deployment-fixes.ultrastack.org) |
-| **Deprecations** | Breaking-change migration guides and codemod examples for Node.js, Python, TypeScript, and web SDKs | [deprecations.ultrastack.org](https://deprecations.ultrastack.org) |
+| 🤗 **Hugging Face Datasets** | High-signal synthetic SFT datasets for CVE code patching diffs, agent tool-calling reasoning traces, SQL optimization diagnostics, and enterprise API migration codemods | [huggingface.co/ayushjoshi2012](https://huggingface.co/ayushjoshi2012) |
+| 🔌 **RapidAPI Microservices** | Production REST APIs and developer data feeds maintained by the UltraStack engineering team | [rapidapi.com/team/ultrastack-ultrastack-default](https://rapidapi.com/team/ultrastack-ultrastack-default) |
 
 ---
 
-## Privacy & Zero-Trust Architecture
+## 📚 Developer Knowledge & Reference Hubs
+
+| Reference Hub | Focus Area | Live Portal |
+| :--- | :--- | :--- |
+| ⚖️ **StackCompare** | Side-by-side technical comparisons of frameworks, databases, ORMs, and cloud runtimes | [stackcompare.ultrastack.org](https://stackcompare.ultrastack.org) |
+| 🔧 **Deployment Fixes** | Root-cause diagnostics and verified fixes for production build, Docker, and edge deployment errors | [deployment-fixes.ultrastack.org](https://deployment-fixes.ultrastack.org) |
+| ⚠️ **Deprecations** | Breaking-change migration guides and codemod examples for Node.js, Python, TypeScript, and web SDKs | [deprecations.ultrastack.org](https://deprecations.ultrastack.org) |
+
+---
+
+## 🔒 Privacy & Zero-Trust Architecture
 
 All UltraStack web utilities enforce a strict client-side processing boundary:
 
@@ -148,7 +158,7 @@ All UltraStack web utilities enforce a strict client-side processing boundary:
 
 ---
 
-## Repository Index of Direct Workflows
+## 🌐 Complete Ecosystem Index
 
 * **Hub & Desktop Suite:** [https://apps.ultrastack.org](https://apps.ultrastack.org)
 * **Font Subsetter Studio:** [https://fontsubset.ultrastack.org](https://fontsubset.ultrastack.org)
@@ -157,3 +167,5 @@ All UltraStack web utilities enforce a strict client-side processing boundary:
 * **Tech Stack Comparisons:** [https://stackcompare.ultrastack.org](https://stackcompare.ultrastack.org)
 * **Deployment Error Fixes:** [https://deployment-fixes.ultrastack.org](https://deployment-fixes.ultrastack.org)
 * **API & SDK Deprecations:** [https://deprecations.ultrastack.org](https://deprecations.ultrastack.org)
+* **Hugging Face AI Datasets:** [https://huggingface.co/ayushjoshi2012](https://huggingface.co/ayushjoshi2012)
+* **RapidAPI Microservices:** [https://rapidapi.com/team/ultrastack-ultrastack-default](https://rapidapi.com/team/ultrastack-ultrastack-default)
