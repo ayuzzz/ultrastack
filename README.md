@@ -40,7 +40,7 @@
 
 | Application | Primary Use Case | Engine & Execution | Direct Launch |
 | :--- | :--- | :--- | :--- |
-| 🚀 **UltraStack Apps Hub** | Unified launcher for web utilities & native desktop tools | Static Edge Directory | [apps.ultrastack.org](https://apps.ultrastack.org) |
+| 🚀 **UltraStack Desktop Suite** | Unified launcher for web utilities for focused work (zen) | Static Edge Directory | [apps.ultrastack.org](https://apps.ultrastack.org) |
 | 🔤 **WOFF2 Font Subsetter** | Subset `.ttf`, `.otf`, `.woff2` & variable fonts, split CSS `unicode-range`, calculate CLS `size-adjust` | HarfBuzz WASM + Web Worker | [fontsubset.ultrastack.org](https://fontsubset.ultrastack.org) |
 | 📊 **Statement2XLSX** | Parse multi-page & password-protected Indian bank/broker PDF statements into `.xlsx` | Client-Side PDF.js + SheetJS | [statement2xlsx.ultrastack.org](https://statement2xlsx.ultrastack.org) |
 | 📦 **LabelCrop** | Auto-detect and crop multi-page marketplace shipping PDFs into 4x6 thermal labels | Client-Side PDF Vector Cropper | [labelcrop.ultrastack.org](https://labelcrop.ultrastack.org) |
