@@ -5,9 +5,9 @@
 **100% client-side WebAssembly tools for web font optimization, bank/broker PDF-to-Excel conversion, e-commerce shipping label cropping, and technical developer documentation.**
 
 [![Central Hub](https://img.shields.io/badge/Hub-apps.ultrastack.org-4F46E5?style=flat-square)](https://apps.ultrastack.org)
-[![Processing](https://img.shields.io/badge/Execution-100%25_Local_WASM-059669?style=flat-square)](#privacy--zero-trust-architecture)
+[![Execution](https://img.shields.io/badge/Execution-100%25_Local_WASM-059669?style=flat-square)](#privacy--zero-trust-architecture)
 [![Server Uploads](https://img.shields.io/badge/Server_Uploads-Zero_Files_Uploaded-059669?style=flat-square)](#privacy--zero-trust-architecture)
-[![Edge Network](https://img.shields.io/badge/Hosted_On-Cloudflare_Pages-F38020?style=flat-square)](https://apps.ultrastack.org)
+[![Hosted On](https://img.shields.io/badge/Hosted_On-Cloudflare_Pages-F38020?style=flat-square)](https://apps.ultrastack.org)
 
 [Explore All Tools](https://apps.ultrastack.org) • [WOFF2 Font Subsetter](https://fontsubset.ultrastack.org) • [Statement2XLSX](https://statement2xlsx.ultrastack.org) • [LabelCrop](https://labelcrop.ultrastack.org) • [Developer Guides](#developer-knowledge--reference-hubs)
 
@@ -19,10 +19,10 @@
 
 - [Overview](#overview)
 - [Core Browser Utilities](#core-browser-utilities)
-  - [1. WOFF2 Font Subsetter & CSS Studio (`fontsubset.ultrastack.org`)](#1-woff2-font-subsetter--css-studio)
-  - [2. Bank & Broker Statement PDF to Excel (`statement2xlsx.ultrastack.org`)](#2-bank--broker-statement-pdf-to-excel)
-  - [3. E-Commerce Thermal Shipping Label Cropper (`labelcrop.ultrastack.org`)](#3-e-commerce-thermal-shipping-label-cropper)
-  - [4. UltraStack Desktop Suite (`apps.ultrastack.org`)](#4-ultrastack-desktop-suite)
+  - [1. WOFF2 Font Subsetter & CSS Studio](#1-woff2-font-subsetter--css-studio)
+  - [2. Bank & Broker Statement PDF to Excel](#2-bank--broker-statement-pdf-to-excel)
+  - [3. E-Commerce Thermal Shipping Label Cropper](#3-e-commerce-thermal-shipping-label-cropper)
+  - [4. UltraStack Desktop Suite](#4-ultrastack-desktop-suite)
 - [Developer Knowledge & Reference Hubs](#developer-knowledge--reference-hubs)
 - [Privacy & Zero-Trust Architecture](#privacy--zero-trust-architecture)
 - [Repository Index of Direct Workflows](#repository-index-of-direct-workflows)
@@ -40,9 +40,9 @@
 | Application | Primary Use Case | Engine & Execution | Direct Launch |
 | :--- | :--- | :--- | :--- |
 | **UltraStack Apps Hub** | Unified launcher for web utilities & native desktop tools | Static Edge Directory | [apps.ultrastack.org](https://apps.ultrastack.org) |
-| **WOFF2 Font Subsetter** | Subset `.ttf`/`.otf`/`.woff2` & variable fonts, split CSS `unicode-range`, calculate CLS `size-adjust` | HarfBuzz WASM + Web Worker | [fontsubset.ultrastack.org](https://fontsubset.ultrastack.org) |
+| **WOFF2 Font Subsetter** | Subset `.ttf`, `.otf`, `.woff2` & variable fonts, split CSS `unicode-range`, calculate CLS `size-adjust` | HarfBuzz WASM + Web Worker | [fontsubset.ultrastack.org](https://fontsubset.ultrastack.org) |
 | **Statement2XLSX** | Parse multi-page & password-protected Indian bank/broker PDF statements into `.xlsx` | Client-Side PDF.js + SheetJS | [statement2xlsx.ultrastack.org](https://statement2xlsx.ultrastack.org) |
-| **LabelCrop** | Auto-detect and crop multi-page marketplace shipping PDFs into 4×6 thermal labels | Client-Side PDF Vector Cropper | [labelcrop.ultrastack.org](https://labelcrop.ultrastack.org) |
+| **LabelCrop** | Auto-detect and crop multi-page marketplace shipping PDFs into 4x6 thermal labels | Client-Side PDF Vector Cropper | [labelcrop.ultrastack.org](https://labelcrop.ultrastack.org) |
 
 ---
 
@@ -92,12 +92,12 @@ Designed for Indian taxpayers, chartered accountants, and equity/mutual fund inv
 
 ### 3. E-Commerce Thermal Shipping Label Cropper
 
-**Live App:** [LabelCrop — Bulk 4×6 Thermal Shipping Label Cropper](https://labelcrop.ultrastack.org)
+**Live App:** [LabelCrop — Bulk 4x6 Thermal Shipping Label Cropper](https://labelcrop.ultrastack.org)
 
 Built for Indian e-commerce sellers dispatching daily orders across marketplaces and logistics aggregators.
 
 * **Key Capabilities:**
-  * Automatically detects label bounding boxes on A4 marketplace manifests and crops them to crisp 4×6 thermal printer dimensions.
+  * Automatically detects label bounding boxes on A4 marketplace manifests and crops them to crisp 4x6 thermal printer dimensions.
   * Processes multi-page PDF batches in seconds with zero account signup or file uploads.
 * **Supported Marketplace Workflows:**
   * [Meesho Shipping Label Crop Online](https://labelcrop.ultrastack.org/meesho-label-crop-online)
@@ -134,9 +134,26 @@ All UltraStack web utilities enforce a strict client-side processing boundary:
 
 ```text
 [User File (.pdf / .ttf / .woff2)]
-        │
-        ▼  (Local FileReader / ArrayBuffer — Never Transmitted)
+        |
+        v  (Local FileReader / ArrayBuffer — Never Transmitted)
 [Browser Web Worker / WebAssembly Engine]
-        │
-        ▼  (In-Memory Processing + Content-Security-Policy Guardrails)
+        |
+        v  (In-Memory Processing + Content-Security-Policy Guardrails)
 [Instant Local Download (.woff2 / .xlsx / .pdf / .zip)]
+```
+
+* **Zero File Uploads:** Input documents and font binaries never leave your device.
+* **Strict CSP Headers:** Outbound network connections are restricted via Cloudflare edge `Content-Security-Policy` headers.
+* **Volatile Memory Only:** All processed buffers are garbage-collected automatically when you close or refresh the browser tab.
+
+---
+
+## Repository Index of Direct Workflows
+
+* **Hub & Desktop Suite:** [https://apps.ultrastack.org](https://apps.ultrastack.org)
+* **Font Subsetter Studio:** [https://fontsubset.ultrastack.org](https://fontsubset.ultrastack.org)
+* **Statement PDF to Excel:** [https://statement2xlsx.ultrastack.org](https://statement2xlsx.ultrastack.org)
+* **Thermal Label Cropper:** [https://labelcrop.ultrastack.org](https://labelcrop.ultrastack.org)
+* **Tech Stack Comparisons:** [https://stackcompare.ultrastack.org](https://stackcompare.ultrastack.org)
+* **Deployment Error Fixes:** [https://deployment-fixes.ultrastack.org](https://deployment-fixes.ultrastack.org)
+* **API & SDK Deprecations:** [https://deprecations.ultrastack.org](https://deprecations.ultrastack.org)
