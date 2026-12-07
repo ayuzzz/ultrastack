@@ -1,8 +1,8 @@
 <div align="center">
 
-# ⚡ UltraStack — Zero-Trust Browser Utilities, Developer APIs & AI Datasets
+# ⚡ UltraStack — Zero-Trust Browser Utilities, Desktop Apps, Developer APIs & AI Datasets
 
-**100% client-side WebAssembly tools for web font optimization, bank/broker PDF-to-Excel conversion, e-commerce shipping label cropping, developer APIs, and synthetic AI datasets.**
+**100% client-side WebAssembly tools for web font optimization, bank/broker PDF-to-Excel conversion, e-commerce shipping label cropping, native desktop utilities, developer APIs, and synthetic AI datasets.**
 
 [![Central Hub](https://img.shields.io/badge/Hub-apps.ultrastack.org-4F46E5?style=flat-square)](https://apps.ultrastack.org)
 [![Processing](https://img.shields.io/badge/Execution-100%25_Local_WASM-059669?style=flat-square)](#privacy--zero-trust-architecture)
@@ -32,7 +32,7 @@
 
 ## 🧭 Overview
 
-**UltraStack** ([apps.ultrastack.org](https://apps.ultrastack.org)) is an ecosystem of privacy-first browser utilities, developer microservices, synthetic code-remediation datasets, and engineering reference portals. Every browser utility executes deterministically in local memory via WebAssembly—zero server uploads and zero file retention.
+**UltraStack** ([apps.ultrastack.org](https://apps.ultrastack.org)) is an ecosystem of privacy-first browser utilities, lightweight desktop apps, developer microservices, synthetic code-remediation datasets, and engineering reference portals. Every browser utility executes deterministically in local memory via WebAssembly—zero server uploads and zero file retention.
 
 ---
 
@@ -40,7 +40,7 @@
 
 | Application | Primary Use Case | Engine & Execution | Direct Launch |
 | :--- | :--- | :--- | :--- |
-| 🚀 **UltraStack Desktop Suite** | Unified launcher for web utilities for focused work (zen) | Static Edge Directory | [apps.ultrastack.org](https://apps.ultrastack.org) |
+| 🚀 **UltraStack Apps Hub** | Unified launcher for web utilities focussed work (ZEN) | Static Edge Directory | [apps.ultrastack.org](https://apps.ultrastack.org) |
 | 🔤 **WOFF2 Font Subsetter** | Subset `.ttf`, `.otf`, `.woff2` & variable fonts, split CSS `unicode-range`, calculate CLS `size-adjust` | HarfBuzz WASM + Web Worker | [fontsubset.ultrastack.org](https://fontsubset.ultrastack.org) |
 | 📊 **Statement2XLSX** | Parse multi-page & password-protected Indian bank/broker PDF statements into `.xlsx` | Client-Side PDF.js + SheetJS | [statement2xlsx.ultrastack.org](https://statement2xlsx.ultrastack.org) |
 | 📦 **LabelCrop** | Auto-detect and crop multi-page marketplace shipping PDFs into 4x6 thermal labels | Client-Side PDF Vector Cropper | [labelcrop.ultrastack.org](https://labelcrop.ultrastack.org) |
@@ -113,8 +113,9 @@ Built for Indian e-commerce sellers dispatching daily orders across marketplaces
 
 **Live Hub:** [UltraStack Apps & Desktop Downloads](https://apps.ultrastack.org)
 
-* **BezelCharm:** Lightweight macOS and Windows dynamic bezel companion utility.
-* **NotchPrompt:** Instant keyboard-driven desktop AI and prompt launcher.
+* ✨ **BezelCharm:** Lightweight macOS and Windows dynamic bezel companion utility.
+* ⌨️ **NotchPrompt:** Instant keyboard-driven desktop AI and prompt launcher.
+* 🌳 **KeyBonsai:** Clean, tactile desktop keyboard and shortcut productivity companion.
 * Available as native Windows (`.exe`) and macOS (`.dmg`) installers via [apps.ultrastack.org](https://apps.ultrastack.org).
 
 ---
@@ -160,7 +161,7 @@ All UltraStack web utilities enforce a strict client-side processing boundary:
 
 ## 🌐 Complete Ecosystem Index
 
-* **Hub & Desktop Suite:** [https://apps.ultrastack.org](https://apps.ultrastack.org)
+* **Hub & Desktop Suite (BezelCharm, NotchPrompt, KeyBonsai):** [https://apps.ultrastack.org](https://apps.ultrastack.org)
 * **Font Subsetter Studio:** [https://fontsubset.ultrastack.org](https://fontsubset.ultrastack.org)
 * **Statement PDF to Excel:** [https://statement2xlsx.ultrastack.org](https://statement2xlsx.ultrastack.org)
 * **Thermal Label Cropper:** [https://labelcrop.ultrastack.org](https://labelcrop.ultrastack.org)
